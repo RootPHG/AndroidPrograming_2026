@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">AndroidPrograming_2026</string>
+    <string name="board_1_news_title_1">해야 할 일 1</string>
+    <string name="board_1_news_title_2">해야 할 일 2</string>
+    <string name="board_1_news_title_3">해야 할 일 3</string>
+    <string name="board_1_news_title_4">해야 할 일 4</string>
+    <string name="board_1_news_title_5">해야 할 일 5</string>
+    <string name="board_1_news_title_6">해야 할 일 6</string>
+    <string name="board_1_main_title">오늘의 할 일</string>
+    <string name="modal_message">선택하신 항목은 [%1$d]항목 입니다.\n View의 id는 [%2$d] 입니다.</string>
+    <string name="modal_ok_button_text">확인</string>
 </resources>
